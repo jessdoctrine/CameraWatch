@@ -4,7 +4,7 @@ A camera watch app that documents and maps local government officials, law enfor
 
 ## Overview
 
-SoCal-Watch is a community-driven application designed to help Southern California residents access important information about their local government and law enforcement. The project focuses on documenting Riverside County cities, starting with Temecula and Murrieta, with plans to expand to additional cities.
+CameraWatch is a community-driven application designed to help Southern California residents access important information about their local government and law enforcement. The project focuses on documenting Riverside County cities, starting with Temecula and Murrieta, with plans to expand to additional cities.
 
 ## Features
 
